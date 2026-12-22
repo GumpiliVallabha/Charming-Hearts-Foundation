@@ -1,0 +1,22 @@
+{
+  "name": "Charming Hearts Foundation",
+  "short_name": "CHF",
+  "description": "Care that stays. Skills that grow. Charming Hearts Foundation and its education unit, CESI.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fdfbf6",
+  "theme_color": "#fdfbf6",
+  "icons": [
+    {
+      "src": "assets/img/opt/logo-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/img/opt/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
